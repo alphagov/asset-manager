@@ -244,7 +244,7 @@ GEM
       reline (>= 0.4.2)
     jmespath (1.7.0)
     json (3.2.0)
-    jwt (3.4.0)
+    jwt (3.5.0)
       base64
     language_server-protocol (3.17.0.6)
     link_header (0.0.8)
@@ -915,7 +915,7 @@ CHECKSUMS
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   jmespath (1.7.0) sha256=bc157b11bf3fd676b1156d64370f62c65d9d5a9b5dd827360957f42321d76ca7
   json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
-  jwt (3.4.0) sha256=e1a3211c224b2b7927c5ef8c7324721b03c45681fdbeb9fd0ce37543b777ab66
+  jwt (3.5.0) sha256=ae3eee40256437d0109098107a46c97e7593a39c0f54a2a2dae7eec172eea6ef
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
   link_header (0.0.8) sha256=15c65ce43b29f739b30d05e5f25c22c23797e89cf6f905dbb595fb4c70cb55f9
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
